@@ -268,7 +268,7 @@ const AcademyPage: React.FC = () => {
       <section style={{
         position: 'relative',
         padding: '95px 5% 32px',
-        background: 'linear-gradient(180deg, #ffffff 0%, #f8fafc 100%)',
+        background: '#ffffff',
         textAlign: 'center',
         overflow: 'hidden',
         borderBottom: '1px solid #e2e8f0',
@@ -360,7 +360,7 @@ const AcademyPage: React.FC = () => {
       {/* ══════════════════════════════════════════════════════════════ */}
       <section style={{
         padding: '36px 5%',
-        background: '#f8fafc',
+        background: '#f1f5f9',
         borderBottom: '1px solid #e2e8f0',
         position: 'relative',
         overflow: 'hidden',
@@ -795,7 +795,7 @@ const AcademyPage: React.FC = () => {
       {/* ══════════════════════════════════════════════════════════════ */}
       {/* 5. TRAINING IN ACTION                                          */}
       {/* ══════════════════════════════════════════════════════════════ */}
-      <section style={{ padding: '48px 5%', background: '#f8fafc', borderTop: '1px solid #e2e8f0' }}>
+      <section style={{ padding: '48px 5%', background: '#f1f5f9', borderTop: '1px solid #e2e8f0' }}>
         <div style={{ maxWidth: '1240px', margin: '0 auto' }}>
           <div style={{ textAlign: 'center', marginBottom: '36px' }}>
             <span style={{ fontSize: '0.74rem', fontWeight: 800, letterSpacing: '2px', textTransform: 'uppercase', color: '#ea580c', display: 'block', marginBottom: '8px' }}>

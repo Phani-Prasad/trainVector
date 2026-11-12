@@ -142,7 +142,7 @@ const TestimonialsSection: React.FC = () => {
   return (
   <section style={{
     padding: '40px 5%',
-    background: '#f8fafc',
+    background: '#ffffff',
     borderTop: '1px solid #e2e8f0',
     borderBottom: '1px solid #e2e8f0',
   }}>
@@ -323,16 +323,12 @@ const HomePage: React.FC = () => {
       <section style={{
         position: 'relative',
         padding: '95px 5% 32px',
-        background: 'linear-gradient(180deg, #ffffff 0%, #f8fafc 100%)',
+        background: '#ffffff',
         overflow: 'hidden',
         borderBottom: '1px solid #e2e8f0',
       }}>
-        {/* Mesh Blob — orange, top-right */}
-        <div style={{ position: 'absolute', top: '-80px', right: '-60px', width: '520px', height: '420px', borderRadius: '50%', background: 'radial-gradient(circle, rgba(249,115,22,0.18) 0%, rgba(251,146,60,0.10) 40%, transparent 70%)', filter: 'blur(55px)', pointerEvents: 'none', zIndex: 0 }} />
-        {/* Mesh Blob — blue, bottom-left */}
-        <div style={{ position: 'absolute', bottom: '-60px', left: '-80px', width: '460px', height: '360px', borderRadius: '50%', background: 'radial-gradient(circle, rgba(59,130,246,0.14) 0%, rgba(99,102,241,0.08) 40%, transparent 70%)', filter: 'blur(60px)', pointerEvents: 'none', zIndex: 0 }} />
-        {/* Mesh Blob — violet, center */}
-        <div style={{ position: 'absolute', top: '40%', left: '40%', width: '500px', height: '300px', borderRadius: '50%', background: 'radial-gradient(circle, rgba(139,92,246,0.08) 0%, transparent 70%)', filter: 'blur(70px)', pointerEvents: 'none', zIndex: 0 }} />
+        {/* Soft orange glow, top-right */}
+        <div style={{ position: 'absolute', top: '-80px', right: '-60px', width: '520px', height: '420px', borderRadius: '50%', background: 'radial-gradient(circle, rgba(249,115,22,0.12) 0%, rgba(251,146,60,0.06) 40%, transparent 70%)', filter: 'blur(55px)', pointerEvents: 'none', zIndex: 0 }} />
 
         {/* Crisp Grid Overlay */}
         <div style={{
@@ -696,7 +692,7 @@ const HomePage: React.FC = () => {
       {/* ══════════════════════════════════════════════════════════════ */}
       <section style={{
         padding: '36px 5%',
-        background: 'linear-gradient(180deg, #f8fafc 0%, #ffffff 100%)',
+        background: '#f1f5f9',
         borderBottom: '1px solid #e2e8f0',
         position: 'relative',
         overflow: 'hidden',
@@ -833,15 +829,11 @@ const HomePage: React.FC = () => {
       {/* ══════════════════════════════════════════════════════════════ */}
       <section style={{
         padding: '36px 5%',
-        background: '#f1f5f9',
+        background: '#ffffff',
         borderBottom: '1px solid #e2e8f0',
         position: 'relative',
         overflow: 'hidden',
       }}>
-        {/* Mesh Blob — indigo, top-right */}
-        <div style={{ position: 'absolute', top: '-60px', right: '-80px', width: '500px', height: '400px', borderRadius: '50%', background: 'radial-gradient(circle, rgba(99,102,241,0.14) 0%, transparent 70%)', filter: 'blur(65px)', pointerEvents: 'none', zIndex: 0 }} />
-        {/* Mesh Blob — orange, bottom-left */}
-        <div style={{ position: 'absolute', bottom: '-50px', left: '-60px', width: '420px', height: '340px', borderRadius: '50%', background: 'radial-gradient(circle, rgba(249,115,22,0.13) 0%, transparent 70%)', filter: 'blur(55px)', pointerEvents: 'none', zIndex: 0 }} />
         <div style={{ maxWidth: '1240px', margin: '0 auto', position: 'relative', zIndex: 2 }}>
           <div style={{ textAlign: 'center', marginBottom: '26px' }}>
             <span style={{ fontSize: '0.72rem', fontWeight: 800, letterSpacing: '2.5px', textTransform: 'uppercase', color: '#ea580c', display: 'block', marginBottom: '8px' }}>
@@ -954,7 +946,7 @@ const HomePage: React.FC = () => {
       {/* ══════════════════════════════════════════════════════════════ */}
       {/* 4. TESTIMONIALS                                                */}
       {/* ══════════════════════════════════════════════════════════════ */}
-      <section style={{ padding: '40px 5%', background: '#ffffff', borderTop: '1px solid #e2e8f0' }}>
+      <section style={{ padding: '40px 5%', background: '#f1f5f9', borderTop: '1px solid #e2e8f0' }}>
         <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
           <div style={{ textAlign: 'center', marginBottom: '22px' }}>
             <span style={{ fontSize: '0.74rem', fontWeight: 800, letterSpacing: '2px', textTransform: 'uppercase', color: '#ea580c', display: 'block', marginBottom: '8px' }}>
@@ -1001,7 +993,7 @@ const HomePage: React.FC = () => {
       {/* ══════════════════════════════════════════════════════════════ */}
       <section style={{
         padding: '40px 5% 36px',
-        background: 'linear-gradient(180deg, #ffffff 0%, #f8fafc 100%)',
+        background: '#f1f5f9',
         textAlign: 'center',
         position: 'relative',
         overflow: 'hidden',

@@ -7,7 +7,7 @@ const Footer: React.FC = () => (
   <footer className="footer" style={{
     position: 'relative',
     padding: '24px 5% 14px',
-    background: '#626a7c',
+    background: '#081529',
     borderTop: '1px solid rgba(255, 255, 255, 0.18)',
     color: '#f1f5f9',
     overflow: 'hidden',
