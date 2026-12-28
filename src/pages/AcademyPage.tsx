@@ -14,8 +14,9 @@ interface Workshop {
   badge: string;
   title: string;
   description: string;
-  photos: { src: string; alt: string; caption: string }[];
+  photos: { src: string; alt: string; caption: string; pos?: string }[];
   certificate?: { src: string; alt: string; caption: string };
+  poster?: { src: string; alt: string; caption: string };
 }
 
 const WORKSHOPS: Workshop[] = [
@@ -55,6 +56,23 @@ const WORKSHOPS: Workshop[] = [
       alt: 'Certificate of Appreciation from Law Teachers India for serving as Resource Person in the National Level FDP on Use of AI in Teaching and Research',
       caption: 'Certificate of Appreciation from Law Teachers India',
     },
+  },
+  {
+    id: 'law-fdp-dec-2026',
+    badge: 'Faculty Development Programme · Legal Education',
+    title: 'Responsible Use of AI in Legal Learning and Practice',
+    description:
+      'A free, three-day online, hands-on Faculty Development Programme (December 16–18, 2026) for law professors and practising advocates. Participants worked live with ChatGPT, Gemini, Claude, Groq, DraftBot, Drillbit, Kahoot and NotebookLM across course design, teaching, research support and drafting, grounded in Responsible AI, academic ethics and institutional guidelines.',
+    poster: {
+      src: '/images/training/law-fdp-dec-2026-poster.jpg',
+      alt: 'trainVector Faculty Development Programme poster: Responsible Use of Artificial Intelligence in Legal Learning and Practice, December 16 to 18, 2026, online',
+      caption: 'Programme poster: 3 days, live and hands-on, online',
+    },
+    photos: [
+      { src: '/images/training/law-fdp-dec-2026-session-1.jpg', pos: 'left center', alt: 'Opening session of the Faculty Development Programme on responsible AI in legal learning and practice', caption: 'Responsible AI in legal learning and practice, presented live' },
+      { src: '/images/training/law-fdp-dec-2026-session-2.jpg', pos: 'left center', alt: 'Recap slide on how to prompt and what to carry forward: role, context, task, constraints, format', caption: 'How to prompt, and what to carry forward' },
+      { src: '/images/training/law-fdp-dec-2026-session-3.jpg', alt: 'Live demonstration of the Legaify legal learning platform during the programme', caption: 'Live demo of AI for legal learning and drafting' },
+    ],
   },
 ];
 
@@ -842,8 +860,8 @@ const AcademyPage: React.FC = () => {
                 </motion.figure>
               )}
 
-              {ws.photos.length > 0 && <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '20px' }}>
-                {ws.photos.map((photo, i) => (
+              {ws.photos.length > 0 && <div style={{ display: 'grid', gridTemplateColumns: ws.poster ? 'repeat(auto-fit, minmax(230px, 1fr))' : 'repeat(auto-fit, minmax(300px, 1fr))', gap: ws.poster ? '16px' : '20px' }}>
+                {[...(ws.poster ? [ws.poster] : []), ...ws.photos].map((photo, i) => (
                   <motion.figure
                     key={photo.src}
                     initial={{ opacity: 0, y: 20 }}
@@ -859,7 +877,7 @@ const AcademyPage: React.FC = () => {
                       src={photo.src}
                       alt={photo.alt}
                       loading="lazy"
-                      style={{ width: '100%', aspectRatio: '4 / 3', objectFit: 'cover', display: 'block' }}
+                      style={{ width: '100%', aspectRatio: ws.poster ? '1224 / 1109' : '4 / 3', objectFit: 'cover', objectPosition: (photo as { pos?: string }).pos || 'center', display: 'block' }}
                     />
                     <figcaption style={{ padding: '12px 16px', fontSize: '0.82rem', fontWeight: 600, color: '#334155' }}>
                       {photo.caption}

@@ -590,6 +590,15 @@ const HomePage: React.FC = () => {
                     hasOwnText: true,
                   },
                   {
+                    id: 'udsav',
+                    name: 'UDSAV Techsoft',
+                    badge: 'Enterprise Partner',
+                    logo: '/logos/udsav-techsoft-logo.png',
+                    logoHeight: 40,
+                    isDark: false,
+                    hasOwnText: true,
+                  },
+                  {
                     id: 'saveetha-2',
                     name: 'Saveetha University',
                     badge: 'Premier University',
@@ -614,6 +623,15 @@ const HomePage: React.FC = () => {
                     logo: '/logos/wiztekit-logo.png',
                     logoHeight: 24,
                     isDark: true,
+                    hasOwnText: true,
+                  },
+                  {
+                    id: 'udsav-2',
+                    name: 'UDSAV Techsoft',
+                    badge: 'Enterprise Partner',
+                    logo: '/logos/udsav-techsoft-logo.png',
+                    logoHeight: 40,
+                    isDark: false,
                     hasOwnText: true,
                   },
                 ].map((item, idx) => (
@@ -960,6 +978,7 @@ const HomePage: React.FC = () => {
             {[
               { img: '/images/training/manufacturing-genai-workshop-1.jpg', tag: 'Enterprise · Manufacturing', title: 'Gen AI, Agentic AI & AI Governance', text: 'Hands-on Gen AI and Prompt Engineering, agentic workflows, AI Governance and Observability for a manufacturing organisation.' },
               { img: '/images/training/raichur-advocates-ai-workshop-1.jpg', img2: '/images/training/raichur-advocates-ai-workshop-2.jpg', tag: 'Professional · Legal', title: 'AI Workshop for Lawyers & Advocates', text: "Organised by the Raichur Advocates' Association: AI for legal research and drafting, with Responsible AI, Data Privacy and Ethics." },
+              { img: '/images/training/law-fdp-dec-2026-session-1.jpg', pos: 'left center', tag: 'Academia · Legal Education', title: 'FDP: Responsible AI in Legal Learning & Practice', text: 'A free, three-day live online Faculty Development Programme for law professors and advocates: hands-on with leading AI tools, grounded in academic ethics.' },
             ].map((w) => (
               <div key={w.title} style={{ background: '#ffffff', border: '1px solid #e2e8f0', borderRadius: '16px', overflow: 'hidden', boxShadow: '0 4px 20px -2px rgba(15, 23, 42, 0.08)' }}>
                 {w.img2 ? (
@@ -968,7 +987,7 @@ const HomePage: React.FC = () => {
                     <img src={w.img2} alt={`${w.title} — presentation`} loading="lazy" style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
                   </div>
                 ) : (
-                  <img src={w.img} alt={w.title} loading="lazy" style={{ width: '100%', aspectRatio: '16 / 10', objectFit: 'cover', display: 'block' }} />
+                  <img src={w.img} alt={w.title} loading="lazy" style={{ width: '100%', aspectRatio: '16 / 10', objectFit: 'cover', objectPosition: (w as { pos?: string }).pos || 'center', display: 'block' }} />
                 )}
                 <div style={{ padding: '16px 18px 20px' }}>
                   <span style={{ fontSize: '0.64rem', fontWeight: 800, letterSpacing: '1px', textTransform: 'uppercase', color: '#ea580c' }}>{w.tag}</span>
