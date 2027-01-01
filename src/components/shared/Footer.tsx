@@ -199,6 +199,16 @@ const Footer: React.FC = () => (
             </div>
           </div>
         </div>
+
+        {/* Column 4: Recognitions */}
+          <div style={{ display: 'flex', alignItems: 'center', gap: '10px', flexWrap: 'wrap' }}>
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', background: '#ffffff', borderRadius: '8px', height: '78px', padding: '0 10px' }}>
+              <img src="/logos/msme-logo.png" alt="Ministry of Micro, Small & Medium Enterprises, Government of India" style={{ height: '64px', width: 'auto', display: 'block' }} />
+            </div>
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', background: '#ffffff', borderRadius: '8px', height: '78px', padding: '0 10px' }}>
+              <img src="/logos/dpiit-startup-india-logo.png" alt="DPIIT Startup India" style={{ height: '46px', width: 'auto', display: 'block' }} />
+            </div>
+          </div>
       </div>
 
       {/* Bottom Bar: Copyright & Status Tag */}
